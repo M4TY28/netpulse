@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101c29">
+<title>NetPulse | قياس سرعة الإنترنت</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><img src="mark.svg" alt="" width="42" height="42"><strong dir="ltr">NetPulse</strong></div><span class="header-label">اختبار سرعة الإنترنت</span></header>
+<main>
+<section class="intro"><div class="eyebrow"><i></i> اختبار الاتصال</div><h1>اعرف سرعة اتصالك</h1><p>قياس مباشر لسرعة التحميل والرفع وزمن الاستجابة إلى خادم الاختبار.</p></section>
+<section class="test-panel" aria-label="اختبار السرعة">
+  <div class="gauge" dir="ltr">
+    <svg viewBox="0 0 360 215" aria-hidden="true">
+      <defs><linearGradient id="g"><stop stop-color="#21e4c0"/><stop offset="1" stop-color="#55a7ff"/></linearGradient></defs>
+      <path class="track" d="M30 190 A150 150 0 0 1 330 190"/>
+      <path id="arc" d="M30 190 A150 150 0 0 1 330 190" pathLength="100"/>
+      <g class="ticks"><text x="22" y="211">0</text><text x="64" y="91">10</text><text x="168" y="24">100</text><text x="283" y="91">500</text><text x="320" y="211">1G</text></g>
+    </svg>
+    <div class="reading"><strong id="live">—</strong><span>Mbps</span></div>
+  </div>
+  <div class="test-controls"><div id="status" role="status" aria-live="polite">جاهز للاختبار</div><button id="start">ابدأ الاختبار</button><p class="data-note">قد يستهلك الاختبار حتى نحو 512 ميجابايت من الباقة.</p></div>
+  <div class="progress"><div id="progress-fill"></div></div>
+</section>
+<section class="metrics" aria-label="نتائج الاختبار">
+  <article><span class="metric-icon down">↓</span><div><h2>التحميل</h2><div class="number"><strong id="download">—</strong><span>Mbps</span></div></div></article>
+  <article><span class="metric-icon up">↑</span><div><h2>الرفع</h2><div class="number"><strong id="upload">—</strong><span>Mbps</span></div></div></article>
+  <article><span class="metric-icon ping">◷</span><div><h2>زمن الاستجابة</h2><div class="number"><strong id="latency">—</strong><span>ms</span></div></div></article>
+</section>
+<section class="details"><div><h2>تفاصيل القياس</h2><p>تتأثر النتائج بخادم الاختبار والواي فاي والأجهزة الأخرى المتصلة. للحصول على مقارنة مفيدة، كرر الاختبار في ظروف متشابهة.</p></div><div class="jitter">تذبذب الاستجابة <strong id="jitter">—</strong> <span>ms</span></div></section>
+<section class="history"><div class="section-title"><h2>الاختبارات الأخيرة</h2><button id="clear" class="plain" hidden>مسح السجل</button></div><div id="history-list"><p class="empty">ستظهر نتائجك هنا بعد أول اختبار.</p></div></section>
+</main>
+<footer>NetPulse <span>·</span> قياس أداء الاتصال</footer>
+<script src="app.js"></script>
+</body>
+</html>
